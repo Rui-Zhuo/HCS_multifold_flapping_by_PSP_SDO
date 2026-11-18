@@ -17,7 +17,9 @@ Thumbs.db
 config.toml
 hcs_config_local.m
 outputs/
-figures/
+/figures/generated/
+/data/
+/tmp/
 *.log
 
 # Large external model source kept outside version control

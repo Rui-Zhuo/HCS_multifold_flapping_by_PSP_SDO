@@ -1,0 +1,3 @@
+[submodule "FDIPS"]
+	path = FDIPS
+	url = https://github.com/Rui-Zhuo/FDIPS.git
