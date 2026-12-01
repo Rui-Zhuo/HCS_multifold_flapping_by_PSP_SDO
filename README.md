@@ -1,8 +1,8 @@
 # Multifold HCS Flapping Observed by PSP and SDO
 
-![Solar magnetic connection from the flare region to PSP and five crossings of a locally folded, flapping current sheet](figures/hcs_flapping_overview.png)
+![A single three-dimensional view of the flapping heliospheric current sheet, the solar flare region and five PSP crossings](figures/hcs_flapping_overview.png)
 
-*The gold curve connects the inferred solar footpoint near AR 12796 to the PSP region. In the enlarged view, translucent surfaces show two phases of local flapping. Crossing spacings and displacements are schematic.*
+*The near side of the heliospheric current sheet passes in front of the AIA 193 Å solar disk, while the Sun hides the far side. The gold curve traces a possible magnetic connection from the flare region near AR 12796 to PSP. Five white dots mark crossings on the locally folded sheet. The translucent surfaces show the same folds displaced upward and downward.*
 
 MATLAB and Python research code for studying the morphology and dynamics of the inner heliospheric current sheet (HCS), combining Parker Solar Probe (PSP) in situ observations with SDO solar imaging and magnetic-field models. Five successive HCS crossings on **2021 January 17, during Encounter 7**, reveal small-scale folds accompanied by upward and downward flapping; magnetic connectivity and coronal-loop observations suggest a link to activity in the solar source region.
 

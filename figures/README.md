@@ -4,7 +4,7 @@
 
 [hcs_flapping_overview.png](hcs_flapping_overview.png) is an original illustration based on the [associated paper](../paper/Zhuo_et_al_2026_ApJ_HCS_flapping.pdf). The solar disk is an orthographic projection of the SDO/AIA 193 Å CR2239 map used for published Figure 3. The star marks the inferred source region near the mapped footpoint (101.4° Carrington longitude, −27.2° latitude). The map provides solar context. The paper uses a separate AIA 171 Å time sequence to examine flare-associated loop motion.
 
-The gold curve combines a schematic coronal connection with a Parker spiral beyond the source surface. At right, the opaque folded sheet intersects an idealized spacecraft path five times. The translucent outlines represent the same local sheet displaced upward and downward. The drawing illustrates a possible flare-driven motion and uses schematic scales and crossing spacings.
+The gold curve combines a schematic coronal connection with a Parker spiral beyond the source surface. The solar sphere and the warped current sheet share one orthographic projection. Depth ordering places the near-side sheet in front of the solar disk and hides the far-side sheet behind it. Five white dots show intersections of an idealized PSP path with the local folds. Semi-transparent surfaces show two displaced phases of the same folds. The drawing illustrates a possible flare-driven motion. Relative sizes, crossing spacings and displacements are schematic.
 
 ## Published figures
 
