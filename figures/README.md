@@ -1,4 +1,12 @@
-# Published figure provenance
+# Figure provenance
+
+## Study overview schematic
+
+[hcs_flapping_overview.png](hcs_flapping_overview.png) is an original illustration based on the [associated paper](../paper/Zhuo_et_al_2026_ApJ_HCS_flapping.pdf). The solar disk is an orthographic projection of the SDO/AIA 193 Å CR2239 map used for published Figure 3. The star marks the inferred source region near the mapped footpoint (101.4° Carrington longitude, −27.2° latitude). The map provides solar context. The paper uses a separate AIA 171 Å time sequence to examine flare-associated loop motion.
+
+The gold curve combines a schematic coronal connection with a Parker spiral beyond the source surface. At right, the opaque folded sheet intersects an idealized spacecraft path five times. The translucent outlines represent the same local sheet displaced upward and downward. The drawing illustrates a possible flare-driven motion and uses schematic scales and crossing spacings.
+
+## Published figures
 
 These JPEGs reproduce Figures 1–5 of Zhuo, Rui, Jiansen He, Die Duan, Ziqi Wu, and Chuanpeng Hou, “Flapping of Multifold Heliospheric Current Sheet Observed by Parker Solar Probe,” *The Astrophysical Journal* 1000, 243 (2026), [doi:10.3847/1538-4357/ae40ff](https://doi.org/10.3847/1538-4357/ae40ff).
 

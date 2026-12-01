@@ -1,5 +1,9 @@
 # Multifold HCS Flapping Observed by PSP and SDO
 
+![Solar magnetic connection from the flare region to PSP and five crossings of a locally folded, flapping current sheet](figures/hcs_flapping_overview.png)
+
+*The gold curve connects the inferred solar footpoint near AR 12796 to the PSP region. In the enlarged view, translucent surfaces show two phases of local flapping. Crossing spacings and displacements are schematic.*
+
 MATLAB and Python research code for studying the morphology and dynamics of the inner heliospheric current sheet (HCS), combining Parker Solar Probe (PSP) in situ observations with SDO solar imaging and magnetic-field models. Five successive HCS crossings on **2021 January 17, during Encounter 7**, reveal small-scale folds accompanied by upward and downward flapping; magnetic connectivity and coronal-loop observations suggest a link to activity in the solar source region.
 
 Associated article: **Rui Zhuo et al., “Flapping of Multifold Heliospheric Current Sheet Observed by Parker Solar Probe,” The Astrophysical Journal 1000, 243 (2026).** [Open-access PDF](paper/Zhuo_et_al_2026_ApJ_HCS_flapping.pdf) · [DOI: 10.3847/1538-4357/ae40ff](https://doi.org/10.3847/1538-4357/ae40ff)
@@ -11,30 +15,6 @@ Associated article: **Rui Zhuo et al., “Flapping of Multifold Heliospheric Cur
 3. **Diagnose discontinuities and flapping.** Examine magnetic and velocity changes, perform Smith/discontinuity diagnostics, and estimate the normal motion from the crossing geometry and plasma velocity. Compare the sequence with static folds, steady flapping, and kink-like flapping; the published normal speeds range from several to hundreds of km/s.
 4. **Connect PSP to its solar source.** Use source-surface fields and the Parker solar-wind solution to interpret magnetic connectivity. Locate the prescribed backmapped footpoint near AR12796, and examine AIA 171 Å slit observations for flare-associated coronal-loop oscillations.
 5. **Place the event in a global context.** Compare HMI/GONG magnetograms, PFSS/FDIPS or external PSI products, and a schematic three-dimensional HCS. Assess the source-region interpretation alongside the local Kelvin–Helmholtz scenario discussed in the paper; the exact origin of the folds remains unresolved.
-
-### Key results
-
-The following **five published figures** were extracted from the open-access article. They are reference results, not figures regenerated during repository organization; see [figure provenance and attribution](figures/README.md).
-
-**Figure 1 — Five successive HCS crossings.** Magnetic field, proton moments, and electron pitch-angle distributions establish the event context and local LMN geometry.
-
-![Published Figure 1: PSP event overview](figures/figure_01_event_overview.jpg)
-
-**Figure 2 — Distinguishing folding from flapping.** Four schematic configurations separate intrinsic morphology from current-sheet motion.
-
-![Published Figure 2: crossing and flapping scenarios](figures/figure_02_crossing_scenarios.jpg)
-
-**Figure 3 — Solar magnetic connectivity.** The backmapped footpoint lies near AR12796 in the CR2239 AIA 193 Å global image.
-
-![Published Figure 3: magnetic footpoint](figures/figure_03_magnetic_footpoint.jpg)
-
-**Figure 4 — Coronal-loop dynamics.** AIA 171 Å slit observations show loop motions before and after the source-region flare.
-
-![Published Figure 4: coronal-loop slit observations](figures/figure_04_coronal_loop_dynamics.jpg)
-
-**Figure 5 — Global HCS structure.** The source-surface neutral line and a Parker-solution-based sketch put the PSP trajectory in context; the global model does not resolve all local folds.
-
-![Published Figure 5: source-surface field and three-dimensional HCS](figures/figure_05_global_hcs_structure.jpg)
 
 ## Repository layout
 
@@ -51,7 +31,7 @@ HCS_multifold_flapping_by_PSP_SDO/     # Local checkout: CODE/
 │   └── MGN/                         # Retained external MGN/tomography code
 ├── FDIPS/                           # External solver, pinned Git submodule
 ├── FDIPS_SWMF/                      # Historical solver settings and products
-├── figures/                         # Five article figures and provenance
+├── figures/                         # Study schematic, five article figures and provenance
 ├── paper/                           # Open-access article PDF and provenance
 ├── references/paper.bib              # BibTeX citation
 ├── CITATION.cff                     # GitHub citation metadata
@@ -239,3 +219,27 @@ The article and extracted figures are available under [CC BY 4.0](https://creati
 We thank the Parker Solar Probe mission and the FIELDS and SWEAP teams, the SDO/AIA and HMI teams, and the Helioviewer project for observations and data access. We acknowledge Predictive Science Inc. for heliospheric simulation products and NSO/NISP–GONG for synoptic data. The paper acknowledges support for the Peking University work from NSFC, NKRDC, and CNSA under grants 42241118, 42530105, 2021YFA0718600, 2022YFF0503800, 42150105, D010301, D050106, and D050103.
 
 We also acknowledge the developers of SunPy, Astropy, pfsspy, SpacePy, sunkit-image, FDIPS/SWMF, and the retained MGN/tomography tools. Use of MGN should cite Morgan and Druckmüller (2014), *Solar Physics*, 289, 2945–2955, [doi:10.1007/s11207-014-0523-9](https://doi.org/10.1007/s11207-014-0523-9), as requested in the bundled MGN notice.
+
+## Key figures
+
+The following **five published figures** were extracted from the open-access article. They are reference results, not figures regenerated during repository organization; see [figure provenance and attribution](figures/README.md).
+
+**Figure 1 — Five successive HCS crossings.** Magnetic field, proton moments, and electron pitch-angle distributions establish the event context and local LMN geometry.
+
+![Published Figure 1: PSP event overview](figures/figure_01_event_overview.jpg)
+
+**Figure 2 — Distinguishing folding from flapping.** Four schematic configurations separate intrinsic morphology from current-sheet motion.
+
+![Published Figure 2: crossing and flapping scenarios](figures/figure_02_crossing_scenarios.jpg)
+
+**Figure 3 — Solar magnetic connectivity.** The backmapped footpoint lies near AR12796 in the CR2239 AIA 193 Å global image.
+
+![Published Figure 3: magnetic footpoint](figures/figure_03_magnetic_footpoint.jpg)
+
+**Figure 4 — Coronal-loop dynamics.** AIA 171 Å slit observations show loop motions before and after the source-region flare.
+
+![Published Figure 4: coronal-loop slit observations](figures/figure_04_coronal_loop_dynamics.jpg)
+
+**Figure 5 — Global HCS structure.** The source-surface neutral line and a Parker-solution-based sketch put the PSP trajectory in context; the global model does not resolve all local folds.
+
+![Published Figure 5: source-surface field and three-dimensional HCS](figures/figure_05_global_hcs_structure.jpg)
